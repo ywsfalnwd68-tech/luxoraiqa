@@ -1,0 +1,6 @@
+{
+  "name": "Luxora",
+  "description": "Luxora تقدم منتجات مختارة بعناية بتصميم فاخر وجودة عالية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

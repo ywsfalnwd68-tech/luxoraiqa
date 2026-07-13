@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-gold-50: #FAF8F5;
+  --color-gold-100: #F3EDD7;
+  --color-gold-200: #E5D7AF;
+  --color-gold-300: #D4BC81;
+  --color-gold-400: #C5A059;
+  --color-gold-500: #C5A059;
+  --color-gold-600: #B18E4E;
+  --color-gold-700: #93743A;
+  --color-gold-800: #6A5328;
+  --color-gold-900: #3E3016;
+
+  --color-brand-dark: #1A1A1A;
+  --color-brand-gold: #C5A059;
+}
+
+@utility font-serif {
+  font-family: var(--font-serif);
+}
+
+@utility font-sans {
+  font-family: var(--font-sans);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom smooth transition classes and luxury components */
+.gold-gradient {
+  background: linear-gradient(135deg, #E5D7AF 0%, #C5A059 50%, #93743A 100%);
+}
+
+.gold-border-hover {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gold-border-hover:hover {
+  border-color: #C5A059;
+  box-shadow: 0 10px 30px -10px rgba(197, 160, 89, 0.15);
+}
+
