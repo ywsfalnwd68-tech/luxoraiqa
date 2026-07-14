@@ -57,11 +57,14 @@ import hermesEzePurple from "./assets/images/hermes_eze_purple_1783900111294.jpg
 import hermesEzeSoftPink from "./assets/images/hermes_eze_soft_pink_1783900122040.jpg";
 // @ts-ignore
 import hermesSparkBlack from "./assets/images/hermes_spark_black_1783900299454.jpg";
+// @ts-ignore
+import kawsCollectibleBlack from "./assets/images/kaws_collectible_black_1784069701392.jpg";
 
 export const categories = [
   { id: "all", arabicName: "الكل" },
   { id: "clothing", arabicName: "ملابس فاخرة" },
-  { id: "footwear", arabicName: "أحذية راقية" }
+  { id: "footwear", arabicName: "أحذية راقية" },
+  { id: "collectibles", arabicName: "تحف ومجسمات فاخرة" }
 ];
 
 export const products: Product[] = [
@@ -354,6 +357,21 @@ export const products: Product[] = [
     description: "صندل فلات عصري راقٍ من طراز سبارك الأيقوني باللون الأسود الملكي، يتميز بتصميم فتحة بيضاوية مزدوجة مستوحاة من مرساة السفينة (Chaine d'Ancre) مع سير كاحل جلدي أنيق يلتف بنعومة وإبزيم فضي ناعم، ليوفر لكِ التوازن المثالي بين الأناقة المطلقة والراحة اليومية المريحة.",
     specs: ["جلد عجل طبيعي ناعم بلون أسود ملكي فاحم يحافظ على رونقه طويلاً", "تصميم فتحة بيضاوية مزدوجة مبتكر يجسد الأناقة والجاذبية المعمارية لدار هيرميس", "نعل مسطح مريح للغاية مصنوع من جلد العجل الطبيعي المبطن لمشي مريح طوال اليوم", "إبزيم معدني فضي ناعم ومقاوم للصدأ قابل للتعديل لمقاس مثالي"],
     image: hermesSparkBlack
+  },
+  {
+    id: "kaws-companion-black-set",
+    name: "KAWS Companion & Dissected Vinyl Figurine Set - Matte Black",
+    arabicName: "مجموعة مجسمات كوز (KAWS) الأيقونية - الإصدار الأسود الفاخر",
+    category: "collectibles",
+    arabicCategory: "تحف ومجسمات فاخرة",
+    description: "طقم فني راقٍ وحصري من مجسمات كوز (KAWS) الأيقونية الشهيرة باللون الأسود المطفي الفاخر (Matte Black). تشتمل المجموعة على مجسمات الـ Companion الكلاسيكية بعيونها المميزة برمز الـ XX باللون الأصفر الخاطف، ومجسمات الـ Dissected الأنيقة التي تظهر نصفها بتفاصيل تشريحية فنية ملونة ومثيرة للاهتمام (الرأس الأخضر، الدماغ الوردي، والعضلات والتفاصيل التشريحية الداخلية). تعد هذه المجموعة تحفة كوليكتبل ممتازة تضفي لمسة من الحداثة والفن المعاصر والفرادة على منزلك أو مكتبك الفخم.",
+    specs: [
+      "مجسمات فنية دقيقة للغاية مصنوعة من الفينيل المقوى المتين ومطلية بطلاء مطفي فاخر",
+      "تفاصيل تشريحية داخلية مرسومة يدوياً بدقة هندسية ومزينة بألوان غنية ونابضة بالحياة",
+      "ارتفاع متناسق ومثالي لوضعها على المكاتب، الأرفف الخاصة، وفي المعارض الفنية المنزلية",
+      "قطعة فنية نادرة وإصدار خاص ومحدود يمثل إضافة مذهلة لمجموعات مقتني الفن الحديث"
+    ],
+    image: kawsCollectibleBlack
   }
 ];
 
